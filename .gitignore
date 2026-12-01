@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated artifacts (recreate with the scripts)
+data/*.csv
+models/*.joblib
+reports/*.txt
+
+# Keep the empty folders in git
+!data/.gitkeep
+!models/.gitkeep
+!reports/.gitkeep
